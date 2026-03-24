@@ -1,0 +1,223 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* LIGHT MODE — Fleek Design System (cream/sunflower/bluebell) */
+:root {
+  --button-outline: rgba(0,0,0, .10);
+  --badge-outline: rgba(0,0,0, .05);
+  --opaque-button-border-intensity: -8;
+  --elevate-1: rgba(0,0,0, .03);
+  --elevate-2: rgba(0,0,0, .08);
+  --background: 40 45% 94%;      /* cream #F6F1E7 */
+  --foreground: 218 19% 16%;     /* grey-900 #222832 */
+  --border: 220 17% 93%;         /* grey-300 #EAECF0 */
+  --card: 0 0% 100%;             /* white */
+  --card-foreground: 218 19% 16%;
+  --card-border: 217 16% 84%;    /* grey-400 #D0D5DD */
+  --sidebar: 37 48% 95%;         /* cream-700 #F8F3EB */
+  --sidebar-foreground: 218 19% 16%;
+  --sidebar-border: 220 17% 93%;
+  --sidebar-primary: 44 93% 62%; /* sunflower #F8C642 */
+  --sidebar-primary-foreground: 0 0% 0%;
+  --sidebar-accent: 40 45% 94%;
+  --sidebar-accent-foreground: 218 19% 16%;
+  --sidebar-ring: 44 93% 62%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 218 19% 16%;
+  --popover-border: 220 17% 93%;
+  --primary: 231 60% 61%;        /* bluebell #6071D7 */
+  --primary-foreground: 0 0% 100%;
+  --secondary: 216 24% 96%;      /* grey-200 #F2F4F7 */
+  --secondary-foreground: 218 19% 16%;
+  --muted: 216 24% 96%;
+  --muted-foreground: 221 13% 46%; /* grey-600 #667085 */
+  --accent: 40 45% 94%;
+  --accent-foreground: 218 19% 16%;
+  --destructive: 4 86% 58%;      /* red #F04438 */
+  --destructive-foreground: 0 0% 100%;
+  --input: 217 16% 84%;          /* grey-400 */
+  --ring: 231 60% 61%;           /* bluebell */
+  --chart-1: 231 60% 61%;        /* bluebell */
+  --chart-2: 44 93% 62%;         /* sunflower */
+  --chart-3: 152 82% 39%;        /* green */
+  --chart-4: 25 79% 57%;         /* marigold */
+  --chart-5: 15 88% 56%;         /* vibrant-orange */
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --radius: .5rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 1px 2px -1px hsl(0 0% 0% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 1px 2px -1px hsl(0 0% 0% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 2px 4px -1px hsl(0 0% 0% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 4px 6px -1px hsl(0 0% 0% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 8px 10px -1px hsl(0 0% 0% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+
+  --sidebar-primary-border: hsl(var(--sidebar-primary));
+  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --sidebar-accent-border: hsl(var(--sidebar-accent));
+  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --primary-border: hsl(var(--primary));
+  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --secondary-border: hsl(var(--secondary));
+  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --muted-border: hsl(var(--muted));
+  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --accent-border: hsl(var(--accent));
+  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --destructive-border: hsl(var(--destructive));
+  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+}
+
+/* DARK MODE — Fleek Design System */
+.dark {
+  --button-outline: rgba(255,255,255, .10);
+  --badge-outline: rgba(255,255,255, .05);
+  --opaque-button-border-intensity: 9;
+  --elevate-1: rgba(255,255,255, .04);
+  --elevate-2: rgba(255,255,255, .09);
+  --background: 0 0% 6%;          /* grey-950 #0F0F0F */
+  --foreground: 210 20% 98%;      /* grey-100 #F9FAFB */
+  --border: 218 19% 16%;          /* grey-900 #222832 */
+  --card: 218 24% 10%;            /* between grey-900 and grey-950 */
+  --card-foreground: 210 20% 98%;
+  --card-border: 218 19% 16%;
+  --sidebar: 218 24% 8%;
+  --sidebar-foreground: 210 20% 98%;
+  --sidebar-border: 218 19% 16%;
+  --sidebar-primary: 43 100% 75%;  /* sunflower-700 #FFDB7E */
+  --sidebar-primary-foreground: 0 0% 0%;
+  --sidebar-accent: 218 19% 16%;
+  --sidebar-accent-foreground: 210 20% 98%;
+  --sidebar-ring: 43 100% 75%;
+  --popover: 218 24% 12%;
+  --popover-foreground: 210 20% 98%;
+  --popover-border: 218 19% 16%;
+  --primary: 231 59% 70%;          /* bluebell-700 #8491DF */
+  --primary-foreground: 0 0% 0%;
+  --secondary: 218 19% 16%;
+  --secondary-foreground: 210 20% 98%;
+  --muted: 218 19% 16%;
+  --muted-foreground: 218 15% 65%; /* grey-500 #98A2B3 */
+  --accent: 218 24% 14%;
+  --accent-foreground: 210 20% 98%;
+  --destructive: 4 86% 58%;        /* red #F04438 */
+  --destructive-foreground: 0 0% 100%;
+  --input: 218 24% 27%;            /* grey-800 #344054 */
+  --ring: 231 59% 70%;             /* bluebell-700 */
+  --chart-1: 231 59% 70%;          /* bluebell-700 */
+  --chart-2: 43 100% 75%;          /* sunflower-700 */
+  --chart-3: 152 82% 55%;          /* green lighter */
+  --chart-4: 25 79% 65%;           /* marigold lighter */
+  --chart-5: 15 88% 65%;           /* vibrant-orange lighter */
+  --shadow-2xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 1px 2px -1px hsl(0 0% 0% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 1px 2px -1px hsl(0 0% 0% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 2px 4px -1px hsl(0 0% 0% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 4px 6px -1px hsl(0 0% 0% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 8px 10px -1px hsl(0 0% 0% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
+
+  --sidebar-primary-border: hsl(var(--sidebar-primary));
+  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --sidebar-accent-border: hsl(var(--sidebar-accent));
+  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --primary-border: hsl(var(--primary));
+  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --secondary-border: hsl(var(--secondary));
+  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --muted-border: hsl(var(--muted));
+  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --accent-border: hsl(var(--accent));
+  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --destructive-border: hsl(var(--destructive));
+  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer utilities {
+  input[type="search"]::-webkit-search-cancel-button {
+    @apply hidden;
+  }
+
+  [contenteditable][data-placeholder]:empty::before {
+    content: attr(data-placeholder);
+    color: hsl(var(--muted-foreground));
+    pointer-events: none;
+  }
+
+  .no-default-hover-elevate {}
+  .no-default-active-elevate {}
+
+  .toggle-elevate::before,
+  .toggle-elevate-2::before {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0px;
+    border-radius: inherit;
+    z-index: -1;
+  }
+
+  .toggle-elevate.toggle-elevated::before {
+    background-color: var(--elevate-2);
+  }
+
+  .border.toggle-elevate::before {
+    inset: -1px;
+  }
+
+  .hover-elevate:not(.no-default-hover-elevate),
+  .active-elevate:not(.no-default-active-elevate),
+  .hover-elevate-2:not(.no-default-hover-elevate),
+  .active-elevate-2:not(.no-default-active-elevate) {
+    position: relative;
+    z-index: 0;
+  }
+
+  .hover-elevate:not(.no-default-hover-elevate)::after,
+  .active-elevate:not(.no-default-active-elevate)::after,
+  .hover-elevate-2:not(.no-default-hover-elevate)::after,
+  .active-elevate-2:not(.no-default-active-elevate)::after {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0px;
+    border-radius: inherit;
+    z-index: 999;
+  }
+
+  .hover-elevate:hover:not(.no-default-hover-elevate)::after,
+  .active-elevate:active:not(.no-default-active-elevate)::after {
+    background-color: var(--elevate-1);
+  }
+
+  .hover-elevate-2:hover:not(.no-default-hover-elevate)::after,
+  .active-elevate-2:active:not(.no-default-active-elevate)::after {
+    background-color: var(--elevate-2);
+  }
+
+  .border.hover-elevate:not(.no-hover-interaction-elevate)::after,
+  .border.active-elevate:not(.no-active-interaction-elevate)::after,
+  .border.hover-elevate-2:not(.no-hover-interaction-elevate)::after,
+  .border.active-elevate-2:not(.no-active-interaction-elevate)::after,
+  .border.hover-elevate:not(.no-hover-interaction-elevate)::after {
+    inset: -1px;
+  }
+}
